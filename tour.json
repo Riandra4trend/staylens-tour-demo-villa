@@ -1,0 +1,192 @@
+{
+  "id": "f065bdcf-5a0e-469b-a887-6c0d7367d92b",
+  "slug": "demo-villa",
+  "title": "Demo Villa",
+  "subtitle": "A sample walk-through in six rooms",
+  "description": "Sample tour that shows what a purchased StayLens tour looks like. The panoramas are CC0 images by Greg Zaal from Poly Haven and do not show one real property.",
+  "locale": "en",
+  "preview": false,
+  "scenes": [
+    {
+      "id": "lounge",
+      "title": "Lounge",
+      "kind": "equirect",
+      "source": "scenes/lounge.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "terrace",
+          "yaw": 60.0,
+          "pitch": -4.0,
+          "label": "Terrace"
+        },
+        {
+          "to": "bedroom",
+          "yaw": -43.0,
+          "pitch": -4.0,
+          "label": "Bedroom"
+        },
+        {
+          "to": "kitchen",
+          "yaw": -140.0,
+          "pitch": -6.0,
+          "label": "Dining & kitchen"
+        }
+      ],
+      "hotspots": [
+        {
+          "yaw": 100.0,
+          "pitch": -6.0,
+          "title": "Wood-burning stove",
+          "text": "Info markers like this one carry a title and a short text. Use them for the details a guest asks about."
+        }
+      ],
+      "initial_yaw": 45.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "bedroom",
+      "title": "Bedroom",
+      "kind": "equirect",
+      "source": "scenes/bedroom.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "bathroom",
+          "yaw": -88.0,
+          "pitch": -5.0,
+          "label": "Bathroom"
+        },
+        {
+          "to": "lounge",
+          "yaw": -117.0,
+          "pitch": -5.0,
+          "label": "Lounge"
+        }
+      ],
+      "hotspots": [
+        {
+          "yaw": 25.0,
+          "pitch": 0.0,
+          "title": "Garden view",
+          "text": null
+        }
+      ],
+      "initial_yaw": -165.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "bathroom",
+      "title": "Bathroom",
+      "kind": "equirect",
+      "source": "scenes/bathroom.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "bedroom",
+          "yaw": 78.0,
+          "pitch": -6.0,
+          "label": "Bedroom"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": -45.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "kitchen",
+      "title": "Dining & kitchen",
+      "kind": "equirect",
+      "source": "scenes/kitchen.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "lounge",
+          "yaw": -105.0,
+          "pitch": -5.0,
+          "label": "Lounge"
+        },
+        {
+          "to": "pool",
+          "yaw": -48.0,
+          "pitch": -6.0,
+          "label": "Pool"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": -30.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "terrace",
+      "title": "Terrace",
+      "kind": "equirect",
+      "source": "scenes/terrace.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "lounge",
+          "yaw": 12.0,
+          "pitch": -2.0,
+          "label": "Lounge"
+        },
+        {
+          "to": "pool",
+          "yaw": -100.0,
+          "pitch": -4.0,
+          "label": "Pool"
+        }
+      ],
+      "hotspots": [
+        {
+          "yaw": 80.0,
+          "pitch": -12.0,
+          "title": "Breakfast table",
+          "text": null
+        }
+      ],
+      "initial_yaw": 30.0,
+      "initial_pitch": 0.0
+    },
+    {
+      "id": "pool",
+      "title": "Pool",
+      "kind": "equirect",
+      "source": "scenes/pool.jpg",
+      "hfov": null,
+      "links": [
+        {
+          "to": "terrace",
+          "yaw": 150.0,
+          "pitch": 0.0,
+          "label": "Terrace"
+        },
+        {
+          "to": "kitchen",
+          "yaw": -105.0,
+          "pitch": -2.0,
+          "label": "Dining & kitchen"
+        }
+      ],
+      "hotspots": [],
+      "initial_yaw": 60.0,
+      "initial_pitch": 0.0
+    }
+  ],
+  "start_scene": "lounge",
+  "branding": {
+    "primary_color": "#0F766E",
+    "accent_color": "#F59E0B",
+    "background_color": "#0B1220",
+    "logo": null
+  },
+  "contact": {
+    "cta_label": "About these panoramas",
+    "booking_url": "https://polyhaven.com/hdris",
+    "whatsapp": null,
+    "email": null,
+    "website": null
+  },
+  "autorotate": true,
+  "lead_id": null
+}
